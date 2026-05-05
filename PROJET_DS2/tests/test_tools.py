@@ -26,13 +26,14 @@ def sample_data():
 @pytest.fixture
 def valid_kpi_step_data():
     return {
+        "read_csv": {"rows": 2},           # requis par Critic.validate() pour task_type="csv"
         "compute_kpis": {
             "kpis": {
                 "average_occupancy_rate": 0.70,
                 "total_revenue": 18000,
                 "top_regions": {"Tunis": 10000, "Sousse": 8000},
             }
-        }
+        },
     }
 
 
