@@ -1,0 +1,12 @@
+{
+    "run_id": "RUN_20260502_211708",
+    "date": "2026-05-02 21:17:08.293340",
+    "journal_etapes": [
+        "Mode NORMAL: fichier valide utilis\u00e9",
+        "D\u00e9marrage du run RUN_20260502_211708",
+        "Planner a g\u00e9n\u00e9r\u00e9 le plan : [['read_file', 'validate', 'compute_kpis'], ['read_file', 'validate', 'compute_kpis_dp'], ['read_file', 'compute_kpis', 'validate'], ['read_file', 'compute_kpis', 'compute_kpis_dp'], ['read_file', 'compute_kpis_dp', 'validate'], ['read_file', 'compute_kpis_dp', 'compute_kpis'], ['validate', 'read_file', 'compute_kpis'], ['validate', 'read_file', 'compute_kpis_dp'], ['validate', 'compute_kpis', 'read_file'], ['validate', 'compute_kpis', 'compute_kpis_dp'], ['validate', 'compute_kpis_dp', 'read_file'], ['validate', 'compute_kpis_dp', 'compute_kpis'], ['compute_kpis', 'read_file', 'validate'], ['compute_kpis', 'read_file', 'compute_kpis_dp'], ['compute_kpis', 'validate', 'read_file'], ['compute_kpis', 'validate', 'compute_kpis_dp'], ['compute_kpis', 'compute_kpis_dp', 'read_file'], ['compute_kpis', 'compute_kpis_dp', 'validate'], ['compute_kpis_dp', 'read_file', 'validate'], ['compute_kpis_dp', 'read_file', 'compute_kpis'], ['compute_kpis_dp', 'validate', 'read_file'], ['compute_kpis_dp', 'validate', 'compute_kpis'], ['compute_kpis_dp', 'compute_kpis', 'read_file'], ['compute_kpis_dp', 'compute_kpis', 'validate']]",
+        "Executor a termin\u00e9 l'analyse du fichier CSV",
+        "Critic a valid\u00e9 avec le statut : FAIL: No result generated"
+    ],
+    "resultats_finaux": null
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_001",
+    "step_name": "read_csv",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:07.654692"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_001",
+    "step_name": "read_csv",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:07.877784"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_002",
+    "step_name": "compute_kpis",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:07.878858"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_002",
+    "step_name": "compute_kpis",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:07.963793"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_003",
+    "step_name": "report",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:07.964162"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "STEP_003",
+    "step_name": "report",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:09.019738"
+  },
+  {
+    "run_id": "RUN-dc0ee8a9",
+    "step_id": "FINAL",
+    "step_name": "CRITIC",
+    "event": "APPROVED",
+    "timestamp": "2026-05-05T20:48:09.020333"
+  }
+]

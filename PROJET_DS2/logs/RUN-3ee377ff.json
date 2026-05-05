@@ -1,0 +1,51 @@
+[
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_001",
+    "step_name": "call_api",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:56.548460"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_001",
+    "step_name": "call_api",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:56.551282"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_002",
+    "step_name": "compute_kpis",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:56.551691"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_002",
+    "step_name": "compute_kpis",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:56.583742"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_003",
+    "step_name": "report",
+    "event": "STARTED",
+    "timestamp": "2026-05-05T20:48:56.584201"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "STEP_003",
+    "step_name": "report",
+    "event": "SUCCESS",
+    "timestamp": "2026-05-05T20:48:56.873323"
+  },
+  {
+    "run_id": "RUN-3ee377ff",
+    "step_id": "FINAL",
+    "step_name": "CRITIC",
+    "event": "REJECTED",
+    "timestamp": "2026-05-05T20:48:56.873631"
+  }
+]

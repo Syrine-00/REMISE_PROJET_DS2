@@ -1,0 +1,20 @@
+# Core
+pandas>=2.0
+pydantic>=2.0
+tenacity>=8.0
+httpx>=0.27          # real HTTP calls (replaces requests in api_tool)
+
+# Visualisation
+matplotlib>=3.7
+plotly>=5.0
+
+# Web GUI
+streamlit>=1.30
+
+# Testing
+pytest>=7.4
+pytest-asyncio>=0.23   # required for @pytest.mark.asyncio
+anyio>=4.0
+
+# Optional CLI chart backend
+# Install TkAgg extras separately if running main.py interactively
